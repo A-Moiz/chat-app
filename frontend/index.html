@@ -7,5 +7,31 @@
     <link rel="stylesheet" href="./style.css" />
     <script src="./script.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <main>
+      <h1>Chat Room</h1>
+      <div class="message-field">
+        <template id="message-template">
+          <div class="user-message">
+            <h4 class="name"></h4>
+            <p class="message"></p>
+          </div>
+        </template>
+      </div>
+
+      <div class="add-message">
+        <form>
+          <input type="text" id="name" name="name" placeholder="Name..." />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="50"
+            placeholder="Write here..."
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </main>
+  </body>
 </html>
