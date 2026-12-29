@@ -10,6 +10,7 @@
   <body>
     <main>
       <h1>Chat Room</h1>
+      <p id="info-message"></p>
       <div class="message-field">
         <template id="message-template">
           <div class="user-message">
@@ -20,14 +21,21 @@
       </div>
 
       <div class="add-message">
-        <form>
-          <input type="text" id="name" name="name" placeholder="Name..." />
+        <form id="add-message-form">
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Name..."
+            required
+          />
           <textarea
             id="message"
             name="message"
             rows="5"
             cols="50"
             placeholder="Write here..."
+            required
           ></textarea>
           <button type="submit">Send</button>
         </form>
