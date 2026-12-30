@@ -1,4 +1,5 @@
-const backendUrl = "http://127.0.0.1:3000/messages";
+const backendUrl =
+  "https://vqqnfq93ile5aku9qpwqmged.trainees.hosting.cyf.academy/messages";
 
 const userName = document.getElementById("name");
 const userMessage = document.getElementById("message");
