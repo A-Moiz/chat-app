@@ -1,5 +1,5 @@
 const backendUrl =
-  "https://vqqnfq93ile5aku9qpwqmged.trainees.hosting.cyf.academy/messages";
+  "https://h2ow54eys4qhy0xaisopnvwr.trainees.hosting.cyf.academy/messages";
 
 const userName = document.getElementById("name");
 const userMessage = document.getElementById("message");
