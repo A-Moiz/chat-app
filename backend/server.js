@@ -1,4 +1,4 @@
-import express from "express";
+import express, { text } from "express";
 import cors from "cors";
 
 const app = express();
@@ -7,7 +7,7 @@ const port = 3000;
 
 const messages = [
   {
-    name: "Abdul Moiz",
+    name: "Abdul D Moiz",
     text: "Assalamualaikum warahmatullahi wabarakatuh",
   },
   {
@@ -15,6 +15,7 @@ const messages = [
     text: "Waalaikumsalam warahmatullahi wabarakatuh",
   },
   { name: "Monkey D Luffy", text: "Be my Nakama!!!" },
+  { name: "Abdul D Moiz", text: "Alhamdulillah" },
 ];
 
 function getMessages() {
